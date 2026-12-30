@@ -2,7 +2,7 @@
 (() => {
   const SUSPENSE_END = Date.parse("2027-01-01T09:00:00+05:30"); // real scores return at this time (IST)
   const SWING = 0.25;    // displayed score moves up to ±25% around the real one
-  const EVERY = 60000;   // recalculate every minute
+  const EVERY = 15000;   // recalculate every minute
 
   const on = () => Date.now() < SUSPENSE_END;
   const bucket = () => Math.floor(Date.now() / EVERY);
