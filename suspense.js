@@ -69,7 +69,7 @@
 
   const banner = document.createElement("div");
   banner.className = "sx-banner";
-  banner.innerHTML = `<b>Bring in major business in the last 2 days to keep your position!</b><span>Scores are changing till the last moment.</span><small>Suspense mode: scores and ranks shown are shuffled every minute. Real standings are revealed at the end.</small>`;
+  banner.innerHTML = `<b>Bring in major business in the last 2 days to keep your position!</b><span>Scores are changing till the last moment.</span>`;
   banner.hidden = !on();
   $("#individual").before(banner);
 
